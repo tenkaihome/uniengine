@@ -21,7 +21,7 @@ const DONATE_METHODS = [
     {
         id: "donate",
         name: "Buy me a coffee",
-        link: "https://abc.paypal.com/demo",   // TODO: replace with real donate link
+        link: "https://buymeacoffee.com/uniengine",
         color: "text-emerald-400",
         bgColor: "bg-emerald-500/10",
         borderColor: "border-emerald-500/30",
